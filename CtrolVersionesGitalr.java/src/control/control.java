@@ -6,6 +6,8 @@ public class control {
 			System.out.print("Prueba control 1");
 			System.out.print("Prueba rama 1");
 			System.out.print("Commit and push rama 1");
+			System.out.print("Prueba rama 2");
+			System.out.print("Commit and push rama 2");
 
 
 	}
